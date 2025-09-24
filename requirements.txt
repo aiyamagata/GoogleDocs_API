@@ -1,0 +1,26 @@
+# API連携実践課題 - 必要なライブラリ
+
+# HTTPリクエスト用
+requests>=2.31.0
+
+# JSON処理の強化
+jsonschema>=4.19.0
+
+# ログ機能
+loguru>=0.7.0
+
+# 環境変数管理
+python-dotenv>=1.0.0
+
+# テスト用（開発時のみ）
+pytest>=7.4.0
+pytest-mock>=3.11.0
+
+# 型ヒント用
+typing-extensions>=4.7.0
+
+# Google API クライアント
+google-api-python-client>=2.100.0
+google-auth>=2.23.0
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.1.0
